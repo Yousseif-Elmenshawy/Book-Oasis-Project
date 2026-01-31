@@ -1,0 +1,45 @@
+:root {
+  --oasis-brown: #4a3f35;
+  --oasis-beige: #f5f1ed;
+  --oasis-green: #606c38;
+}
+.menu-hero {
+  background-color: var(--oasis-green);
+  color: var(--oasis-beige);
+  padding: 80px 0;
+  margin-top: 56px; /* Navbar height */
+}
+.section-title {
+  color: var(--oasis-brown);
+  margin-bottom: 40px;
+  text-align: center;
+  font-weight: 300;
+  font-size: 3rem;
+}
+#bookRecommendations {
+  background-color: var(--oasis-beige);
+}
+.footer {
+  background-color: var(--oasis-green);
+  color: var(--oasis-beige);
+  padding: 30px;
+}
+/* Scroll Animation Classes */
+.hidden {
+  opacity: 0;
+  filter: blur(5px);
+  transform: translateX(-100%);
+  transition: all 1s;
+}
+
+.show {
+  opacity: 1;
+  filter: blur(0);
+  transform: translateX(0);
+}
+
+@media (prefers-reduced-motion) {
+  .hidden {
+    transition: none;
+  }
+}
